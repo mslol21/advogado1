@@ -13,8 +13,11 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Advocacia Premium | Defesa Estratégica",
-  description: "Atendimento personalizado, soluções jurídicas eficientes e acompanhamento completo do seu caso.",
+  metadataBase: new URL("https://advogado.konnexy.com.br"),
+  title: { default: "Modelo de site para advocacia | Calixto", template: "%s | Modelo Calixto" },
+  description: "Demonstração Konnexy de site institucional para advocacia, com áreas de atuação e navegação ilustrativas. Não oferece serviços jurídicos.",
+  robots: { index: false, follow: true },
+  openGraph: { title: "Calixto — Modelo de site para advocacia", description: "Demonstração de layout; não é um escritório de advocacia.", locale: "pt_BR", type: "website" },
 };
 
 export default function RootLayout({

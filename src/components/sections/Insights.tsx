@@ -7,21 +7,21 @@ import { ArrowRight, BookOpen } from "lucide-react";
 const articles = [
   {
     title: "O Novo Marco Regulatório de Fusões e Aquisições no Brasil",
-    date: "12 Março 2026",
+    date: "Tema ilustrativo",
     category: "Corporate M&A",
-    readTime: "5 min",
+    readTime: "Exemplo",
   },
   {
     title: "Jurisprudência do STJ sobre Desconsideração da Personalidade Jurídica",
-    date: "28 Fevereiro 2026",
+    date: "Tema ilustrativo",
     category: "Contencioso",
-    readTime: "8 min",
+    readTime: "Exemplo",
   },
   {
     title: "Holdings Familiares: Estratégias de Blindagem Frente à Nova Reforma Tributária",
-    date: "15 Fevereiro 2026",
+    date: "Tema ilustrativo",
     category: "Wealth Planning",
-    readTime: "6 min",
+    readTime: "Exemplo",
   }
 ];
 
@@ -62,7 +62,7 @@ export function Insights() {
               transition={{ duration: 1, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
               className="text-white/40 font-light leading-relaxed mb-10 text-sm"
             >
-              Acompanhe as teses jurídicas inovadoras e análises de mercado elaboradas pelos sócios da nossa banca.
+              Exemplo de organização de pautas jurídicas, sem artigos publicados ou orientação profissional.
             </motion.p>
             <motion.div
               initial={{ opacity: 0, y: 20 }}

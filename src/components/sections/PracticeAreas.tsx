@@ -84,7 +84,7 @@ export function PracticeAreas() {
               transition={{ duration: 1, delay: index * 0.15, ease: [0.16, 1, 0.3, 1] }}
               className="group relative"
             >
-              <Link href={`/atuacao/${area.id}`} className="block h-full cursor-pointer overflow-hidden">
+              <Link href="/atuacao" className="block h-full cursor-pointer overflow-hidden">
                 <div className="relative h-[60vh] md:h-[550px] w-full overflow-hidden mb-8 bg-[#0A0A0A]">
                   <div className="absolute inset-0 bg-[#000000]/60 mix-blend-multiply z-10 group-hover:opacity-20 transition-opacity duration-1000" />
                   <img 

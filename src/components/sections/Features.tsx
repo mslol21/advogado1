@@ -63,7 +63,7 @@ export function Features() {
             transition={{ duration: 1, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
             className="text-white/50 text-sm md:text-base font-light tracking-wide leading-relaxed"
           >
-            Não aceitamos casos onde não possamos entregar um impacto transformador. Nossa atuação é restrita, cirúrgica e desenhada para vitórias.
+            Seção demonstrativa para organizar os diferenciais de um escritório, sem promessa de resultado.
           </motion.p>
         </div>
 

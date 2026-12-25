@@ -18,7 +18,7 @@ export default function Contato() {
           <div className="container mx-auto px-4 relative z-10 text-center max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-serif font-bold mb-6">Fale Conosco</h1>
             <p className="text-lg md:text-xl text-primary-foreground/80 leading-relaxed">
-              Estamos prontos para ouvir você e encontrar a melhor solução jurídica para o seu caso.
+              Demonstração do contato: não há atendimento jurídico nem envio de dados. Use somente informações fictícias.
             </p>
           </div>
         </section>
@@ -39,7 +39,7 @@ export default function Contato() {
                       </div>
                       <div>
                         <h4 className="font-bold text-foreground mb-1">Endereço</h4>
-                        <p className="text-muted-foreground">Av. Paulista, 1000 - Bela Vista<br/>São Paulo, SP - CEP 01310-100</p>
+                        <p className="text-muted-foreground">Endereço a configurar</p>
                       </div>
                     </div>
                     
@@ -49,7 +49,7 @@ export default function Contato() {
                       </div>
                       <div>
                         <h4 className="font-bold text-foreground mb-1">Telefone</h4>
-                        <p className="text-muted-foreground">(11) 99999-9999</p>
+                        <p className="text-muted-foreground">Telefone a configurar</p>
                       </div>
                     </div>
 
@@ -59,7 +59,7 @@ export default function Contato() {
                       </div>
                       <div>
                         <h4 className="font-bold text-foreground mb-1">E-mail</h4>
-                        <p className="text-muted-foreground">contato@calixtoadvocacia.com.br</p>
+                        <p className="text-muted-foreground">E-mail a configurar</p>
                       </div>
                     </div>
 
@@ -69,7 +69,7 @@ export default function Contato() {
                       </div>
                       <div>
                         <h4 className="font-bold text-foreground mb-1">Horário de Atendimento</h4>
-                        <p className="text-muted-foreground">Segunda a Sexta: 09h às 18h<br/>Sábados: Apenas com agendamento</p>
+                        <p className="text-muted-foreground">Horários a configurar</p>
                       </div>
                     </div>
                   </div>
@@ -77,21 +77,14 @@ export default function Contato() {
 
                 <div className="rounded-2xl overflow-hidden shadow-lg border border-border/50 h-[300px]">
                   {/* Map Placeholder using iframe (Google Maps embed) */}
-                  <iframe 
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1436402450553!2d-46.65471418502227!3d-23.563339184682025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1620000000000!5m2!1spt-BR!2sbr" 
-                    width="100%" 
-                    height="100%" 
-                    style={{ border: 0 }} 
-                    allowFullScreen={false} 
-                    loading="lazy"
-                  ></iframe>
+                  <p className="flex h-full items-center justify-center text-muted-foreground">Mapa demonstrativo, sem endereço configurado.</p>
                 </div>
               </div>
 
               {/* Contact Form */}
               <div className="bg-card p-8 md:p-10 rounded-3xl shadow-xl border border-border/50">
-                <h2 className="text-2xl font-serif font-bold text-foreground mb-6">Envie sua mensagem</h2>
-                <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
+                <h2 className="text-2xl font-serif font-bold text-foreground mb-6">Formulário demonstrativo</h2>
+                <form className="space-y-6" onSubmit={(e) => { e.preventDefault(); window.alert("Simulação concluída. Nenhuma mensagem foi enviada."); }}>
                   <div className="space-y-2">
                     <Label htmlFor="name">Nome Completo</Label>
                     <Input id="name" placeholder="Digite seu nome" className="h-12 bg-background" />
@@ -119,13 +112,13 @@ export default function Contato() {
                       id="message" 
                       rows={5}
                       className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
-                      placeholder="Descreva brevemente seu caso..."
+                      placeholder="Digite somente um exemplo fictício"
                     ></textarea>
                   </div>
 
                   <Button type="submit" className="w-full h-14 text-base bg-primary hover:bg-primary/90 text-primary-foreground">
                     <Send className="mr-2 h-5 w-5" />
-                    Enviar Mensagem
+                    Simular mensagem
                   </Button>
 
                   <div className="relative my-8">
@@ -137,9 +130,9 @@ export default function Contato() {
                     </div>
                   </div>
 
-                  <Button type="button" variant="outline" className="w-full h-14 text-base bg-[#25D366]/10 text-[#25D366] hover:bg-[#25D366]/20 border-[#25D366]/20">
+                  <Button disabled type="button" variant="outline" className="w-full h-14 text-base bg-[#25D366]/10 text-[#25D366] hover:bg-[#25D366]/20 border-[#25D366]/20">
                     <MessageSquare className="mr-2 h-5 w-5" />
-                    Chamar no WhatsApp
+                    WhatsApp não configurado
                   </Button>
                 </form>
               </div>
