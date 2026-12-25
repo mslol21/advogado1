@@ -3,8 +3,9 @@ import { Footer } from "@/components/layout/Footer";
 import { PracticeAreas } from "@/components/sections/PracticeAreas";
 
 export const metadata = {
-  title: "Áreas de Atuação | Calixto Advocacia",
-  description: "Conheça nossas áreas de especialização jurídica.",
+  title: "Áreas de atuação demonstrativas",
+  alternates: { canonical: "/atuacao" },
+  description: "Exemplo de apresentação de áreas jurídicas para um site institucional.",
 };
 
 export default function Atuacao() {
@@ -17,7 +18,7 @@ export default function Atuacao() {
           <div className="container mx-auto px-4 relative z-10 text-center max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-serif font-bold mb-6">Nossas Especialidades</h1>
             <p className="text-lg md:text-xl text-primary-foreground/80 leading-relaxed">
-              Atuação multidisciplinar para oferecer soluções completas e eficientes para você ou sua empresa.
+              Seções ilustrativas para apresentar áreas de atuação, sem oferta profissional.
             </p>
           </div>
         </section>

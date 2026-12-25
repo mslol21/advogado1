@@ -1,34 +1,6 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { useEffect, useState } from "react";
-
-function Counter({ end, suffix = "" }: { end: number, suffix?: string }) {
-  const [count, setCount] = useState(0);
-
-  useEffect(() => {
-    let startTime: number;
-    let animationFrame: number;
-
-    const updateCount = (timestamp: number) => {
-      if (!startTime) startTime = timestamp;
-      const progress = timestamp - startTime;
-      const duration = 2000; // 2 seconds
-
-      if (progress < duration) {
-        setCount(Math.min(Math.floor((progress / duration) * end), end));
-        animationFrame = requestAnimationFrame(updateCount);
-      } else {
-        setCount(end);
-      }
-    };
-
-    animationFrame = requestAnimationFrame(updateCount);
-    return () => cancelAnimationFrame(animationFrame);
-  }, [end]);
-
-  return <span>{count}{suffix}</span>;
-}
 
 export function Stats() {
   return (
@@ -45,9 +17,9 @@ export function Stats() {
             transition={{ duration: 1 }}
           >
             <div className="text-4xl md:text-5xl font-serif text-white font-light mb-2">
-              <Counter end={15} suffix="+" />
+              01
             </div>
-            <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-semibold">Anos de Excelência</div>
+            <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-semibold">Apresentação institucional</div>
           </motion.div>
 
           <motion.div
@@ -57,9 +29,9 @@ export function Stats() {
             transition={{ duration: 1, delay: 0.2 }}
           >
             <div className="text-4xl md:text-5xl font-serif text-white font-light mb-2">
-              <Counter end={500} suffix="+" />
+              02
             </div>
-            <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-semibold">Casos Resolvidos</div>
+            <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-semibold">Áreas de atuação</div>
           </motion.div>
 
           <motion.div
@@ -69,9 +41,9 @@ export function Stats() {
             transition={{ duration: 1, delay: 0.4 }}
           >
             <div className="text-4xl md:text-5xl font-serif text-white font-light mb-2">
-              <Counter end={98} suffix="%" />
+              03
             </div>
-            <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-semibold">Taxa de Sucesso</div>
+            <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-semibold">Conteúdo informativo</div>
           </motion.div>
 
           <motion.div
@@ -81,9 +53,9 @@ export function Stats() {
             transition={{ duration: 1, delay: 0.6 }}
           >
             <div className="text-4xl md:text-5xl font-serif text-white font-light mb-2">
-              <Counter end={250} suffix="M+" />
+              04
             </div>
-            <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-semibold">Em Patrimônio Protegido</div>
+            <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-semibold">Contato demonstrativo</div>
           </motion.div>
         </div>
       </div>

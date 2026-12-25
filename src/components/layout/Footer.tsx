@@ -18,7 +18,7 @@ export function Footer() {
               </div>
             </Link>
             <p className="text-sm font-light leading-relaxed mb-8 max-w-xs text-white/40">
-              Boutique jurídica de alto padrão dedicada a soluções cirúrgicas para demandas empresariais e civis complexas.
+              Modelo Konnexy de site para advocacia. Dados ilustrativos, sem oferta de serviço jurídico.
             </p>
           </div>
 
@@ -26,11 +26,11 @@ export function Footer() {
           <div>
             <h4 className="text-[10px] font-semibold tracking-[0.3em] uppercase text-white mb-8">Navegação</h4>
             <ul className="space-y-4">
-              {['Início', 'Sobre Nós', 'Expertise', 'Publicações', 'Contato', 'Portal do Cliente'].map((item) => (
-                <li key={item}>
-                  <Link href="#" className="text-sm hover:text-accent transition-colors font-light tracking-wide flex items-center gap-2 group">
+              {[{name:'Início',href:'/'},{name:'Sobre Nós',href:'/sobre'},{name:'Expertise',href:'/atuacao'},{name:'Publicações',href:'/blog'},{name:'Contato',href:'/contato'}].map((item) => (
+                <li key={item.name}>
+                  <Link href={item.href} className="text-sm hover:text-accent transition-colors font-light tracking-wide flex items-center gap-2 group">
                     <span className="w-3 h-[1px] bg-white/20 group-hover:bg-accent transition-colors" />
-                    {item}
+                    {item.name}
                   </Link>
                 </li>
               ))}
@@ -39,19 +39,19 @@ export function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 className="text-[10px] font-semibold tracking-[0.3em] uppercase text-white mb-8">Sede Faria Lima</h4>
+            <h4 className="text-[10px] font-semibold tracking-[0.3em] uppercase text-white mb-8">Contato ilustrativo</h4>
             <ul className="space-y-6 text-sm font-light">
               <li className="flex gap-4 items-start group">
                 <MapPin className="h-5 w-5 text-accent shrink-0 opacity-70 group-hover:opacity-100 transition-opacity" strokeWidth={1.5} />
-                <span className="leading-relaxed">Av. Brigadeiro Faria Lima, 3000<br/>Itaim Bibi, São Paulo - SP<br/>CEP 01451-000</span>
+                <span className="leading-relaxed">Endereço não configurado</span>
               </li>
               <li className="flex gap-4 items-center group">
                 <Phone className="h-5 w-5 text-accent shrink-0 opacity-70 group-hover:opacity-100 transition-opacity" strokeWidth={1.5} />
-                <span>+55 11 99999-9999</span>
+                <span>Telefone não configurado</span>
               </li>
               <li className="flex gap-4 items-center group">
                 <Mail className="h-5 w-5 text-accent shrink-0 opacity-70 group-hover:opacity-100 transition-opacity" strokeWidth={1.5} />
-                <span className="group-hover:text-white transition-colors">contato@calixto.com.br</span>
+                <span className="group-hover:text-white transition-colors">E-mail não configurado</span>
               </li>
             </ul>
           </div>
@@ -59,14 +59,14 @@ export function Footer() {
           {/* Newsletter / CTA */}
           <div>
             <h4 className="text-[10px] font-semibold tracking-[0.3em] uppercase text-white mb-8">Newsletter Jurídica</h4>
-            <p className="text-sm font-light mb-6 text-white/40">Receba atualizações estratégicas sobre jurisprudências e mercado.</p>
+            <p className="text-sm font-light mb-6 text-white/40">Espaço ilustrativo de inscrição; não envia dados.</p>
             <div className="flex">
               <input 
-                type="email" 
+                type="email" disabled aria-label="Inscrição demonstrativa"
                 placeholder="Seu e-mail corporativo" 
                 className="bg-[#0A0A0A] border border-white/10 px-4 py-3 w-full text-sm text-white focus:outline-none focus:border-accent/50 transition-colors placeholder:text-white/20"
               />
-              <button className="bg-accent text-[#030303] px-4 py-3 hover:bg-white transition-colors">
+              <button disabled aria-label="Newsletter demonstrativa" className="bg-accent text-[#030303] px-4 py-3 hover:bg-white transition-colors">
                 <ArrowRight className="h-4 w-4" />
               </button>
             </div>
@@ -76,14 +76,14 @@ export function Footer() {
         {/* Bottom */}
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-light text-white/30">
           <div className="flex flex-col md:flex-row items-center gap-4">
-            <p>© {new Date().getFullYear()} Sociedade de Advogados Calixto. Todos os direitos reservados.</p>
+            <p>© {new Date().getFullYear()} Calixto — modelo demonstrativo Konnexy.</p>
             <span className="hidden md:inline text-white/10">|</span>
-            <p className="font-mono text-[10px] uppercase tracking-widest text-white/20">Registro OAB/SP 12.345</p>
+            <p className="font-mono text-[10px] uppercase tracking-widest text-white/20">Sem registro profissional demonstrado</p>
           </div>
           <div className="flex gap-6">
-            <Link href="#" className="hover:text-accent transition-colors">LinkedIn</Link>
-            <Link href="#" className="hover:text-accent transition-colors">Instagram</Link>
-            <Link href="#" className="hover:text-accent transition-colors">Termos de Uso</Link>
+
+
+
           </div>
         </div>
       </div>

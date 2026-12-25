@@ -6,24 +6,24 @@ import Link from "next/link";
 
 const partners = [
   {
-    name: "Dr. Alexandre Calixto",
+    name: "Perfil ilustrativo",
     role: "Sócio Fundador",
-    credentials: "OAB/SP 112.345",
-    expertise: "Mestre em Direito Societário pela USP. Ex-membro do CARF.",
+    credentials: "Sem registro demonstrado",
+    expertise: "Espaço destinado à apresentação da experiência profissional, mediante confirmação.",
     image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=800&auto=format&fit=crop",
   },
   {
-    name: "Dra. Helena Vanzella",
+    name: "Perfil ilustrativo",
     role: "Sócia Diretora",
-    credentials: "OAB/SP 223.456",
-    expertise: "Doutora em Direito Civil. Especialista em Blindagem Patrimonial.",
+    credentials: "Sem registro demonstrado",
+    expertise: "Espaço destinado à apresentação da experiência profissional, mediante confirmação.",
     image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop",
   },
   {
-    name: "Dr. Roberto Gusmão",
+    name: "Perfil ilustrativo",
     role: "Sócio de Litígio",
-    credentials: "OAB/SP 334.567",
-    expertise: "Especialista em Contencioso Estratégico e Tribunais Superiores.",
+    credentials: "Sem registro demonstrado",
+    expertise: "Espaço destinado à apresentação da experiência profissional, mediante confirmação.",
     image: "https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=800&auto=format&fit=crop",
   }
 ];
@@ -43,7 +43,7 @@ export function Team() {
             >
               <div className="w-8 h-[1px] bg-accent" />
               <span className="text-accent text-[10px] font-semibold tracking-[0.4em] uppercase">
-                A Banca
+                Exemplo de equipe
               </span>
             </motion.div>
             <motion.h2 
@@ -68,7 +68,7 @@ export function Team() {
               href="/sobre" 
               className="group flex items-center gap-4 text-[10px] font-semibold uppercase tracking-[0.3em] text-white/50 hover:text-accent transition-colors"
             >
-              Conhecer toda a equipe
+              Conhecer o modelo
               <div className="w-10 h-10 rounded-none border border-white/10 flex items-center justify-center group-hover:border-accent transition-colors bg-white/5">
                 <ArrowRight className="h-4 w-4" />
               </div>
@@ -90,7 +90,7 @@ export function Team() {
                 <div className="absolute inset-0 bg-[#000000]/40 group-hover:bg-transparent transition-colors duration-700 z-10" />
                 <img 
                   src={partner.image} 
-                  alt={partner.name}
+                  alt="Retrato ilustrativo de banco de imagens"
                   className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-[1.5s] ease-[0.16,1,0.3,1] opacity-80 group-hover:opacity-100 object-top"
                 />
               </div>

@@ -12,7 +12,7 @@ export function Hero() {
         {/* Striking Background Image */}
         <img
           src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2000&auto=format&fit=crop"
-          alt="Luxury Architecture"
+          alt=""
           className="w-full h-full object-cover grayscale opacity-50"
         />
         
@@ -34,7 +34,7 @@ export function Hero() {
           >
             <div className="w-8 h-[1px] bg-accent" />
             <span className="text-accent text-[9px] md:text-[10px] font-semibold tracking-[0.4em] uppercase">
-              Excelência & Estratégia
+              MODELO DEMONSTRATIVO · ADVOCACIA
             </span>
           </motion.div>
 
@@ -54,7 +54,7 @@ export function Hero() {
             transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="text-base md:text-lg text-white/50 mb-14 max-w-2xl font-light leading-relaxed tracking-wide"
           >
-            Boutique jurídica focada em soluções implacáveis para demandas complexas. Proteção patrimonial, estruturação empresarial e defesas cirúrgicas para um grupo seleto de clientes.
+            Modelo de site institucional com apresentação de áreas de atuação e experiência de contato. Marca, equipe e informações são ilustrativas; não há atendimento jurídico real.
           </motion.p>
 
           <motion.div
@@ -64,19 +64,18 @@ export function Hero() {
             className="flex flex-col sm:flex-row items-start sm:items-center gap-8"
           >
             <Link 
-              href="/agendar" 
+              href="/contato"
               className="group flex items-center justify-center gap-4 bg-accent text-[#030303] h-14 px-8 text-[10px] tracking-[0.3em] uppercase font-bold transition-all hover:bg-white hover:scale-105 duration-500 ease-out"
             >
-              Consultoria Privada
+              Simular contato
               <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
             </Link>
             
             <Link 
-              href="https://wa.me/5511999999999" 
-              target="_blank" 
+              href="/sobre"
               className="group flex items-center justify-center gap-3 h-14 text-[10px] tracking-[0.2em] uppercase text-white/70 hover:text-white font-medium transition-colors"
             >
-              Falar com Sócio Diretor
+              Conhecer o modelo
             </Link>
           </motion.div>
         </div>

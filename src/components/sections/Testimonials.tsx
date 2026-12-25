@@ -4,21 +4,9 @@ import { motion } from "framer-motion";
 import { Quote } from "lucide-react";
 
 const testimonials = [
-  {
-    quote: "A atuação da equipe foi cirúrgica. Em um momento de crise estrutural, a precisão das análises nos poupou de perdas incalculáveis.",
-    author: "CEO de Multinacional de Logística",
-    role: "Cliente Corporativo"
-  },
-  {
-    quote: "O nível de sofisticação jurídica e discrição é inigualável. Não os considero apenas advogados, mas conselheiros estratégicos do meu family office.",
-    author: "Presidente de Holding Familiar",
-    role: "Cliente de Wealth Management"
-  },
-  {
-    quote: "A agressividade técnica e o domínio do cenário demonstrados no contencioso mudaram o rumo do litígio a nosso favor.",
-    author: "Diretor Jurídico",
-    role: "Instituição Financeira"
-  }
+  { quote: "Modelo de página para apresentar ao visitante quais temas o escritório atende.", author: "Áreas de atuação", role: "Exemplo de conteúdo" },
+  { quote: "O visitante pode navegar pelas seções e visualizar informações sobre a equipe.", author: "Identidade institucional", role: "Exemplo de conteúdo" },
+  { quote: "O formulário de demonstração não transmite informações nem agenda consultas.", author: "Contato demonstrativo", role: "Exemplo de conteúdo" },
 ];
 
 export function Testimonials() {
@@ -46,7 +34,7 @@ export function Testimonials() {
             transition={{ duration: 1, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
             className="text-3xl md:text-5xl font-serif text-white mb-6 font-light"
           >
-            A palavra de quem <span className="italic text-white/80">decide</span>
+            O que este modelo <span className="italic text-white/80">apresenta</span>
           </motion.h2>
         </div>
 
@@ -63,7 +51,7 @@ export function Testimonials() {
               <div>
                 <Quote className="w-8 h-8 text-accent/20 mb-8" strokeWidth={1} />
                 <p className="text-white/60 font-light leading-relaxed mb-8 italic text-sm md:text-base">
-                  "{testimonial.quote}"
+                  {testimonial.quote}
                 </p>
               </div>
               <div>

@@ -2,8 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
-import { MessageSquare, ArrowRight } from "lucide-react";
-import { buttonVariants } from "@/components/ui/button";
+import { ArrowRight } from "lucide-react";
 
 export function Cta() {
   return (
@@ -23,7 +22,7 @@ export function Cta() {
           <div className="flex items-center justify-center gap-4 mb-8">
             <div className="w-12 h-[1px] bg-accent/50" />
             <span className="text-accent text-[10px] font-semibold tracking-[0.4em] uppercase">
-              Contato Privado
+              Contato demonstrativo
             </span>
             <div className="w-12 h-[1px] bg-accent/50" />
           </div>
@@ -33,25 +32,24 @@ export function Cta() {
           </h2>
           
           <p className="text-base md:text-lg text-white/40 mb-12 max-w-2xl mx-auto font-light leading-relaxed">
-            Atendimento exclusivo. Nossa equipe sênior está preparada para atuar na preservação e defesa do seu patrimônio com a máxima discrição.
+            Explore a apresentação e a experiência de contato do modelo. Nenhuma consulta jurídica será agendada.
           </p>
           
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
             <Link 
-              href="https://wa.me/5511999999999" 
-              target="_blank" 
+              href="/contato"
               className="group flex items-center justify-center gap-3 bg-accent text-[#030303] h-14 px-10 text-[10px] tracking-[0.3em] uppercase font-bold transition-all hover:bg-white hover:scale-105 duration-500 w-full sm:w-auto"
             >
-              Falar com Sócio
+              Simular contato
               <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
             </Link>
             
             <Link 
-              href="/agendar" 
+              href="/atuacao"
               className="group relative flex items-center justify-center gap-3 h-14 px-10 text-[10px] tracking-[0.3em] uppercase text-white font-medium border border-white/10 hover:border-accent/50 transition-all duration-500 w-full sm:w-auto overflow-hidden"
             >
               <div className="absolute inset-0 bg-accent/5 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out" />
-              <span className="relative z-10 group-hover:text-accent transition-colors duration-500">Agendar Reunião</span>
+              <span className="relative z-10 group-hover:text-accent transition-colors duration-500">Ver áreas</span>
             </Link>
           </div>
         </motion.div>

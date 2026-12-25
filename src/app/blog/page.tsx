@@ -5,8 +5,9 @@ import { ArrowRight, Calendar, User } from "lucide-react";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 
 export const metadata = {
-  title: "Blog Jurídico | Calixto Advocacia",
-  description: "Artigos, notícias e novidades sobre o mundo do direito.",
+  title: "Publicações demonstrativas",
+  alternates: { canonical: "/blog" },
+  description: "Exemplo de organização editorial de um blog jurídico; não contém artigos publicados.",
 };
 
 const posts = [
@@ -14,8 +15,8 @@ const posts = [
     slug: "reforma-trabalhista-2026",
     title: "O que muda com a nova proposta de reforma trabalhista?",
     excerpt: "Análise completa dos principais pontos em discussão no congresso e como eles podem afetar sua empresa.",
-    date: "15 Jun 2026",
-    author: "Dr. João Calixto",
+    date: "Exemplo editorial",
+    author: "Autoria a configurar",
     category: "Direito Trabalhista",
     image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=800&auto=format&fit=crop"
   },
@@ -23,8 +24,8 @@ const posts = [
     slug: "planejamento-sucessorio",
     title: "A importância do planejamento sucessório para empresas familiares",
     excerpt: "Como garantir a continuidade do negócio e evitar litígios familiares através de um bom planejamento.",
-    date: "10 Jun 2026",
-    author: "Dra. Maria Santos",
+    date: "Exemplo editorial",
+    author: "Autoria a configurar",
     category: "Direito de Família",
     image: "https://images.unsplash.com/photo-1556761175-5973dc0f32b7?q=80&w=800&auto=format&fit=crop"
   },
@@ -32,8 +33,8 @@ const posts = [
     slug: "revisao-aposentadoria",
     title: "Revisão da Vida Toda: Quem tem direito e como solicitar",
     excerpt: "Entenda o impacto da decisão do STF sobre os benefícios previdenciários e descubra se você pode ser beneficiado.",
-    date: "05 Jun 2026",
-    author: "Dr. Carlos Silva",
+    date: "Exemplo editorial",
+    author: "Autoria a configurar",
     category: "Direito Previdenciário",
     image: "https://images.unsplash.com/photo-1554469384-e58fac16e23a?q=80&w=800&auto=format&fit=crop"
   }
@@ -49,12 +50,12 @@ export default function Blog() {
           <div className="container mx-auto px-4 relative z-10 text-center max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-serif font-bold mb-6">Blog Jurídico</h1>
             <p className="text-lg md:text-xl text-primary-foreground/80 leading-relaxed">
-              Artigos, análises e as principais novidades do mundo jurídico explicadas por nossos especialistas.
+              Exemplos de temas para organizar um blog. Não constituem orientação jurídica ou artigos publicados.
             </p>
           </div>
         </section>
 
-        <section className="py-20 bg-background">
+        <section id="publicacoes" className="py-20 bg-background">
           <div className="container mx-auto px-4 md:px-6">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {posts.map((post, index) => (
@@ -79,7 +80,7 @@ export default function Blog() {
                       </div>
                     </div>
                     <CardTitle className="font-serif text-xl group-hover:text-primary transition-colors line-clamp-2">
-                      <Link href={`/blog/${post.slug}`}>{post.title}</Link>
+                      <Link href="#publicacoes">{post.title}</Link>
                     </CardTitle>
                   </CardHeader>
                   <CardContent className="flex-grow">
@@ -89,7 +90,7 @@ export default function Blog() {
                   </CardContent>
                   <CardFooter>
                     <Link href={`/blog/${post.slug}`} className="text-sm font-medium text-accent hover:text-primary flex items-center gap-2 transition-colors mt-auto">
-                      Ler Artigo Completo
+                      Tema ilustrativo
                       <ArrowRight className="h-4 w-4" />
                     </Link>
                   </CardFooter>

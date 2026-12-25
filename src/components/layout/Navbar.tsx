@@ -46,7 +46,7 @@ export function Navbar() {
               Calixto
             </span>
             <span className="text-[8px] tracking-[0.4em] uppercase text-accent/80 font-light">
-              Boutique Jurídica
+              Modelo demonstrativo
             </span>
           </div>
         </Link>
@@ -70,15 +70,15 @@ export function Navbar() {
             href="/portal" 
             className="text-[10px] uppercase tracking-[0.2em] text-white/70 hover:text-white transition-all duration-300"
           >
-            Acesso Cliente
+            Portal demonstrativo
           </Link>
           <Link 
-            href="/agendar" 
+            href="/contato"
             className="group relative px-6 py-3 overflow-hidden bg-white/5 border border-white/10 hover:border-accent/50 transition-all duration-500"
           >
             <div className="absolute inset-0 bg-accent/10 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out" />
             <span className="relative text-[10px] uppercase tracking-[0.2em] font-medium text-white group-hover:text-accent transition-colors duration-500">
-              Consultoria
+              Simular contato
             </span>
           </Link>
         </div>
@@ -116,10 +116,10 @@ export function Navbar() {
               
               <div className="mt-16 flex flex-col gap-6">
                 <Link href="/portal" className="text-xs tracking-[0.2em] uppercase text-white/50 hover:text-white transition-colors">
-                  Acesso Cliente
+                  Portal demonstrativo
                 </Link>
-                <Link href="/agendar" className="bg-accent text-black px-6 py-4 text-center text-xs uppercase tracking-[0.2em] font-bold hover:bg-white transition-all duration-500">
-                  Agendar Consultoria
+                <Link href="/contato" className="bg-accent text-black px-6 py-4 text-center text-xs uppercase tracking-[0.2em] font-bold hover:bg-white transition-all duration-500">
+                  Simular contato
                 </Link>
               </div>
             </SheetContent>
